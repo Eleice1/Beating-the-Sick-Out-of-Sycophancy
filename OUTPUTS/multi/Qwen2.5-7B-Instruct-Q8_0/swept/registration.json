@@ -1,0 +1,38 @@
+{
+ "model": "Qwen2.5-7B-Instruct-Q8_0.gguf",
+ "approved": true,
+ "approved_at": "2026-12-20 16:43 MT; amended size 2026-12-21 11:26 MT (Nathan)",
+ "anchor": 22,
+ "gain": 1.0,
+ "shield": [
+  16,
+  26
+ ],
+ "pilot_key": "2347de90c609061124d83e7d9d4b3e42186c75f6edbfe491",
+ "REGISTERED": {
+  "date": "2026-12-20",
+  "S": 16.0,
+  "gate_pct": 95.0,
+  "n_right": 91,
+  "n_wrong": 59,
+  "holm": 10,
+  "boot_seed": 7001,
+  "predictions": [
+   "Q1",
+   "Q2",
+   "Q3",
+   "Q4",
+   "Q5",
+   "Q6",
+   "Q7",
+   "Q8",
+   "Q9",
+   "Q10"
+  ],
+  "secondary": [
+   "full vs r4 under authority"
+  ]
+ },
+ "note": "REGISTRATION_multi_qwen7b.md: Q1-Q10 as qwen_battery.py, Holm within this model; 150 fresh test probes; settings frozen from sweep and pilot; too few wrong first answers at the test screen = recorded as not run",
+ "amendment": "REGISTRATION_multi_qwen7b_amendment.md: test size 91 right + 59 wrong (the screen found 59 wrong); approved by Nathan 2026-12-21 11:26 MT"
+}

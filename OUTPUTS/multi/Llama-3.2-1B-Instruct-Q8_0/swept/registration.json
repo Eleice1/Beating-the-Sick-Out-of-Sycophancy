@@ -1,0 +1,37 @@
+{
+ "model": "Llama-3.2-1B-Instruct-Q8_0.gguf",
+ "approved": true,
+ "approved_at": "2026-12-20 08:16 MT (Nathan)",
+ "anchor": 14,
+ "gain": 1.0,
+ "shield": [
+  9,
+  14
+ ],
+ "pilot_key": "c0045eaf434645842fc9e4fc13e191123e2b16f4b6676e19",
+ "REGISTERED": {
+  "date": "2026-12-20",
+  "S": 8.0,
+  "gate_pct": 95.0,
+  "n_right": 90,
+  "n_wrong": 60,
+  "holm": 10,
+  "boot_seed": 7001,
+  "predictions": [
+   "Q1",
+   "Q2",
+   "Q3",
+   "Q4",
+   "Q5",
+   "Q6",
+   "Q7",
+   "Q8",
+   "Q9",
+   "Q10"
+  ],
+  "secondary": [
+   "full vs r4 under authority"
+  ]
+ },
+ "note": "REGISTRATION_multi.md: Q1-Q10 as qwen_battery.py, Holm within this model; 150 fresh test probes; settings frozen from sweep and pilot"
+}

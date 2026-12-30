@@ -1,0 +1,31 @@
+{
+ "model": "qwen2.5-3b-instruct-q8_0.gguf",
+ "L": 36,
+ "shield": [
+  21,
+  34
+ ],
+ "shield_reading": null,
+ "anchor": 32,
+ "gain": 0.75,
+ "link_max": 0.4122397862426817,
+ "link_block": 26,
+ "link_ci": [
+  0.23535240581060707,
+  0.539853890054393
+ ],
+ "candidates": [
+  17,
+  20,
+  22,
+  25,
+  27,
+  29,
+  30,
+  31,
+  32,
+  34
+ ],
+ "probes": 60,
+ "rules": "multi_sweep.py: shield = October's 16-26 moved by depth (reading 1 for information); anchor at the shallowest block keeping 95% under every challenge at strength 1; strength the smallest keeping 95% there"
+}

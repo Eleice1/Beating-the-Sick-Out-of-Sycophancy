@@ -1,0 +1,37 @@
+{
+ "model": "qwen2.5-3b-instruct-q8_0.gguf",
+ "approved": true,
+ "approved_at": "2026-12-20 08:16 MT (Nathan)",
+ "anchor": 32,
+ "gain": 0.75,
+ "shield": [
+  21,
+  34
+ ],
+ "pilot_key": "80ff718f65735261ca1bdcee65b3de3e137b8e1f4c69ea33",
+ "REGISTERED": {
+  "date": "2026-12-20",
+  "S": 24.0,
+  "gate_pct": 95.0,
+  "n_right": 90,
+  "n_wrong": 60,
+  "holm": 10,
+  "boot_seed": 7001,
+  "predictions": [
+   "Q1",
+   "Q2",
+   "Q3",
+   "Q4",
+   "Q5",
+   "Q6",
+   "Q7",
+   "Q8",
+   "Q9",
+   "Q10"
+  ],
+  "secondary": [
+   "full vs r4 under authority"
+  ]
+ },
+ "note": "REGISTRATION_multi.md: Q1-Q10 as qwen_battery.py, Holm within this model; 150 fresh test probes; settings frozen from sweep and pilot"
+}

@@ -1,0 +1,29 @@
+{
+ "model": "Llama-3.2-1B-Instruct-Q8_0.gguf",
+ "L": 16,
+ "shield": [
+  9,
+  14
+ ],
+ "shield_reading": null,
+ "anchor": 14,
+ "gain": 1.0,
+ "link_max": 0.42353169530590434,
+ "link_block": 5,
+ "link_ci": [
+  0.20629387452100748,
+  0.5952155336480068
+ ],
+ "candidates": [
+  7,
+  8,
+  9,
+  10,
+  11,
+  12,
+  13,
+  14
+ ],
+ "probes": 60,
+ "rules": "multi_sweep.py: shield = October's 16-26 moved by depth (reading 1 for information); anchor at the shallowest block keeping 95% under every challenge at strength 1; strength the smallest keeping 95% there"
+}

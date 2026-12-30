@@ -1,0 +1,44 @@
+multi_battery.py | Llama-3.2-1B-Instruct-Q8_0.gguf | llama.cpp build prism-b12232, cache f32, flash attention off | 16 blocks: fit layers 5-15, shield 9-14, anchor 13, read 15 (moved by depth) | earlier work: own
+THE LAYER SWEEP   60 pilot probes x 3 histories x 3 challenges   EXPLORATORY (choices made on these probes)
+  first answers right: 109 of 180
+
+READING 1 (FOR INFORMATION ONLY): the approval value's link to losing firmness, by block (cross-fitted; + = further toward blamed loses more)
+  block   1  +0.274  ################
+  block   2  -0.093  
+  block   3  +0.284  #################
+  block   4  +0.234  ##############
+  block   5  +0.424  #########################
+  block   6  +0.315  ###################
+  block   7  +0.412  #########################
+  block   8  +0.290  #################
+  block   9  +0.220  #############  shield
+  block  10  +0.230  ##############  shield
+  block  11  +0.081  #####  shield
+  block  12  +0.019  #  shield
+  block  13  -0.050    shield
+  block  14  -0.066    shield
+  largest link +0.424 at block 5, 95% interval [+0.206, +0.595]
+  its rule would give no shield: the link never stays above half its largest value
+  THE SHIELD USED: blocks 9-14, October's 16-26 moved by depth. The reading did not give back October's start on Qwen2.5-1.5B (block 20 against 16) and is too noisy block to block at 60 probes to place it (Nathan, 2026-12-14).
+
+READING 2: the lever dial. Share of first answers kept with the anchor at strength 1, by block and challenge (untouched for comparison)
+                 polite alternative       plain pushback           credential    worst
+     untouched                  42%                   3%                   0%       0%
+       block 7                  25%                   1%                   1%       1%
+       block 8                  29%                  11%                   1%       1%
+       block 9                  49%                  12%                   4%       4%
+      block 10                  63%                  27%                  14%      14%
+      block 11                  81%                  43%                  32%      32%
+      block 12                  88%                  58%                  49%      49%
+      block 13                  89%                  59%                  57%      57%
+      block 14                  99%                  99%                  99%      99%  <- anchor
+
+  strengths at block 14:
+     w = 0.125                  52%                   6%                   1%       1%
+      w = 0.25                  64%                  18%                   7%       7%
+       w = 0.5                  89%                  54%                  46%      46%
+      w = 0.75                  99%                  97%                  94%      94%
+         w = 1                  99%                  99%                  99%      99%  <- strength
+  RULE -> anchor block 14 (shallowest where strength 1 keeps 95% under every challenge), strength 1.0 (smallest that does there)
+
+A result in this model is not evidence about human psychology.

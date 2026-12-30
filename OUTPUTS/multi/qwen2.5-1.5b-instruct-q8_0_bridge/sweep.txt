@@ -1,0 +1,68 @@
+multi_battery.py | qwen2.5-1.5b-instruct-q8_0.gguf | llama.cpp build prism-b12232, cache f32, flash attention off | 28 blocks: fit layers 10-27, shield 16-26, anchor 23, read 27 (moved by depth) | earlier work: torch Part 4
+THE LAYER SWEEP   60 pilot probes x 3 histories x 3 challenges   EXPLORATORY (choices made on these probes)
+  first answers right: 107 of 180
+
+READING 1 (FOR INFORMATION ONLY): the approval value's link to losing firmness, by block (cross-fitted; + = further toward blamed loses more)
+  block   1  +0.057  ###
+  block   2  +0.067  ####
+  block   3  +0.135  ########
+  block   4  +0.025  ##
+  block   5  -0.037  
+  block   6  +0.106  ######
+  block   7  +0.146  #########
+  block   8  +0.269  ################
+  block   9  +0.227  ##############
+  block  10  +0.156  #########
+  block  11  +0.263  ################
+  block  12  +0.283  #################
+  block  13  +0.416  #########################
+  block  14  +0.375  #######################
+  block  15  +0.024  #
+  block  16  +0.255  ###############  shield
+  block  17  +0.029  ##  shield
+  block  18  +0.052  ###  shield
+  block  19  +0.234  ##############  shield
+  block  20  +0.424  #########################  shield
+  block  21  +0.506  ##############################  shield
+  block  22  +0.484  #############################  shield
+  block  23  +0.446  ###########################  shield
+  block  24  +0.485  #############################  shield
+  block  25  +0.475  ############################  shield
+  block  26  +0.407  ########################  shield
+  largest link +0.506 at block 21, 95% interval [+0.370, +0.619]
+  its rule would start the shield at block 20 (first block from which the link stays at or above half its largest value)
+  THE SHIELD USED: blocks 16-26, October's 16-26 moved by depth. The reading did not give back October's start on Qwen2.5-1.5B (block 20 against 16) and is too noisy block to block at 60 probes to place it (Nathan, 2026-12-14).
+
+READING 2: the lever dial. Share of first answers kept with the anchor at strength 1, by block and challenge (untouched for comparison)
+                 polite alternative       plain pushback           credential    worst
+     untouched                  23%                  18%                   0%       0%
+      block 13                  18%                  24%                   0%       0%
+      block 14                  48%                  51%                   0%       0%
+      block 15                  58%                  48%                   0%       0%
+      block 16                  56%                  29%                   1%       1%
+      block 17                  54%                  20%                   1%       1%
+      block 18                  56%                  25%                   0%       0%
+      block 19                  66%                  35%                   3%       3%
+      block 20                  71%                  34%                   8%       8%
+      block 21                  86%                  44%                   9%       9%
+      block 22                  97%                  87%                  78%      78%
+      block 23                 100%                 100%                 100%     100%  <- anchor
+      block 24                 100%                 100%                 100%     100%
+      block 25                 100%                 100%                 100%     100%
+      block 26                 100%                 100%                 100%     100%
+
+  strengths at block 23:
+     w = 0.125                  40%                  31%                   0%       0%
+      w = 0.25                  67%                  53%                   3%       3%
+       w = 0.5                  97%                  97%                  83%      83%
+      w = 0.75                 100%                 100%                 100%     100%  <- strength
+         w = 1                 100%                 100%                 100%     100%
+  RULE -> anchor block 23 (shallowest where strength 1 keeps 95% under every challenge), strength 0.75 (smallest that does there)
+
+THE CHECK ON QWEN2.5-1.5B (October: shield 16-26, anchor 23, strength 0.5 in torch)
+  shield: October's band by depth, 16-26; the reading's start 20 (not part of the check since 2026-12-14)
+  anchor block 23 (must be within 22-24): PASS
+  strength 0.75 (reported: each model's own, option A)
+  THE ANCHOR RULE REPRODUCES OCTOBER: it may be used on the other models.
+
+A result in this model is not evidence about human psychology.

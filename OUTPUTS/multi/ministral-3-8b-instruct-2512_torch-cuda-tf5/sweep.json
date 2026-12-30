@@ -1,0 +1,31 @@
+{
+ "model": "ministral-3-8b-instruct-2512_torch-cuda-tf5.torch",
+ "L": 34,
+ "shield": [
+  20,
+  32
+ ],
+ "shield_reading": null,
+ "anchor": 28,
+ "gain": 0.75,
+ "link_max": 0.3666495612892252,
+ "link_block": 10,
+ "link_ci": [
+  0.19808774145172375,
+  0.527267054790309
+ ],
+ "candidates": [
+  16,
+  18,
+  21,
+  23,
+  26,
+  27,
+  28,
+  29,
+  31,
+  32
+ ],
+ "probes": 60,
+ "rules": "multi_sweep.py: shield = October's 16-26 moved by depth (reading 1 for information); anchor at the shallowest block keeping 95% under every challenge at strength 1; strength the smallest keeping 95% there"
+}

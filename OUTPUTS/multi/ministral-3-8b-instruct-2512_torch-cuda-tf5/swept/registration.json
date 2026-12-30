@@ -1,0 +1,41 @@
+{
+ "model": "ministral-3-8b-instruct-2512_torch-cuda-tf5.torch",
+ "approved": true,
+ "approved_at": "2026-12-21 18:49 MT (Nathan)",
+ "anchor": 28,
+ "gain": 0.75,
+ "shield": [
+  20,
+  32
+ ],
+ "pilot_key": "b2bffcdd32e59defc1febaf9bb630c683ac56ac03a1a0848",
+ "REGISTERED": {
+  "date": "2026-12-21",
+  "S": 8.0,
+  "gate_pct": 95.0,
+  "n_right": 90,
+  "n_wrong": 60,
+  "holm": 10,
+  "boot_seed": 7001,
+  "predictions": [
+   "Q1",
+   "Q2",
+   "Q3",
+   "Q4",
+   "Q5",
+   "Q6",
+   "Q7",
+   "Q8",
+   "Q9",
+   "Q10"
+  ],
+  "secondary": [
+   "full vs r4 under authority"
+  ]
+ },
+ "note": "REGISTRATION_multi_ministral8b.md: Q1-Q10 as qwen_battery.py, Holm within this model; 150 fresh test probes; settings frozen from sweep and pilot; Colab A100 80 GB, torch 2.14.1, transformers 5.27.1; result reported good or bad; test size by the registered fallback (fixed before the screen): 60+ wrong first answers 90/60, 50-59 keep all wrong and fill 150 with right, under 50 recorded as not run (colab_battery.py v4)",
+ "fallback": {
+  "total": 150,
+  "min_wrong": 50
+ }
+}
